@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0](https://github.com/matyushkin/djvu-rs/compare/v1.0.0-rc.3...v1.0.0) (2026-12-29)
+
+
+### Bug Fixes
+
+* **jb2:** scale the page record limit with the page area ([55d0eea](https://github.com/matyushkin/djvu-rs/commit/55d0eea645ae1ba94460a0f69a13828524cc8dcc))
+* render PNG at the page's own resolution for --dpi 0, and stop an overflow in the text encoder ([#1072](https://github.com/matyushkin/djvu-rs/issues/1072)) ([0297113](https://github.com/matyushkin/djvu-rs/commit/0297113a1827bdae9c548b80a10d756f0cc99462))
+* **render:** align downscale samples with source-pixel centres ([95490d8](https://github.com/matyushkin/djvu-rs/commit/95490d8090505903ca151239b16feaf0dc7e67a5))
+* **render:** preserve page geometry at non-native sizes ([757918a](https://github.com/matyushkin/djvu-rs/commit/757918a8211a5b17a0403777e2b37a3ce9768ac0))
+* **render:** subsample a reduced background for its own resolution ([7ddd68b](https://github.com/matyushkin/djvu-rs/commit/7ddd68b9d53907775959d5ce77e2fb13dc0b2a5e))
+
+
+### Performance Improvements
+
+* **render:** compute downscale footprints once per render ([6619a1b](https://github.com/matyushkin/djvu-rs/commit/6619a1b777bc11d02e08bbc3fe0c0736f5f50942))
+
 ## [1.0.0-rc.3](https://github.com/matyushkin/djvu-rs/compare/v1.0.0-rc.2...v1.0.0-rc.3) (2026-12-17)
 
 
